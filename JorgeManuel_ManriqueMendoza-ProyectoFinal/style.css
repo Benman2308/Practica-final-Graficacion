@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #000;
+}
+
+/* El contenedor ocupa toda la pantalla */
+#scene-container {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* El canvas de three.js */
+canvas {
+  display: block;
+}
+
+/* HUD con instrucciones */
+#hud {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  padding: 10px 14px;
+  background: rgba(0, 0, 0, 0.45);
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 14px;
+  z-index: 10;
+  backdrop-filter: blur(4px);
+}
+
+#hud h1 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
